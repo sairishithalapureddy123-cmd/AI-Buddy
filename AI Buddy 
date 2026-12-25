@@ -1,0 +1,39 @@
+Create a complete native Android application named AI BUDDY.
+
+Purpose: An all-purpose AI chatbot for Android phones.
+
+Design:
+
+- Modern dark blue and purple theme.
+- Attractive home screen.
+- Clean chat interface.
+- Rounded message bubbles.
+- Simple navigation.
+
+Features:
+
+1. AI chatbot for general questions.
+2. Study assistant.
+3. Mathematics explanations.
+4. C programming assistance.
+5. General knowledge.
+6. Creative writing assistance.
+7. Conversation history.
+8. Clear chat option.
+9. Send messages using a button.
+10. Support different screen sizes.
+
+Technical requirements:
+
+- Native Android application.
+- Kotlin programming language.
+- Jetpack Compose interface.
+- Minimum Android version 6.0.
+- Secure AI API connection through a backend.
+- Never expose private API keys in the app.
+- Build a downloadable Android APK.
+
+App name: AI BUDDY
+Package name: com.aibuddy.app
+
+Create a complete, buildable Android Studio project with all required files and instructions.
